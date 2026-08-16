@@ -1,0 +1,4 @@
+config:
+  pulumi-prometheus:kubeconfig: ../pulumi-kind/.kubeconfig
+  pulumi-prometheus:mattermostWebhookFile: ../opentofu-mattermost/mattermost-webhook.url
+encryptionsalt: v1:BL5c/kgJ2oM=:v1:PBu0JKFCpdSaI3vE:ZIpcVN5Od7GedbG8jbkh0Zb1CG+yGA==

@@ -1,0 +1,7 @@
+name: pulumi-prometheus
+description: Prometheus and Grafana on local Kind cluster
+runtime:
+  name: python
+  options:
+    toolchain: uv
+    virtualenv: .venv
